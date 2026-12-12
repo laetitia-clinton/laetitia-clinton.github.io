@@ -1,0 +1,4 @@
+# Invitation privée : on demande aux moteurs de recherche de ne pas la référencer.
+# (Ce n'est PAS une protection : toute personne qui connaît le lien peut l'ouvrir.)
+User-agent: *
+Disallow: /
